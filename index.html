@@ -1,0 +1,906 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bhajan Baithak – 12th July</title>
+  <style>
+    :root {
+      --saffron: #e07b00;
+      --gold: #f5a623;
+      --cream: #fff8f0;
+      --deep: #5a2d00;
+      --text: #2c1a00;
+      --muted: #9b6a30;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Georgia', serif;
+      background: var(--cream);
+      color: var(--text);
+      min-height: 100vh;
+    }
+
+    header {
+      background: linear-gradient(135deg, var(--saffron), #c05e00);
+      color: white;
+      text-align: center;
+      padding: 2rem 1rem 1.5rem;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+    }
+
+    header .om {
+      font-size: 2rem;
+      opacity: 0.9;
+      margin-bottom: 0.3rem;
+    }
+
+    header h1 {
+      font-size: 1.5rem;
+      font-weight: bold;
+      letter-spacing: 0.05em;
+    }
+
+    header p {
+      font-size: 0.9rem;
+      opacity: 0.85;
+      margin-top: 0.3rem;
+    }
+
+    nav {
+      background: var(--deep);
+      padding: 0.75rem 1rem;
+      overflow-x: auto;
+      white-space: nowrap;
+      display: flex;
+      gap: 0.5rem;
+    }
+
+    nav a {
+      color: var(--gold);
+      text-decoration: none;
+      font-size: 0.78rem;
+      padding: 0.35rem 0.75rem;
+      border: 1px solid var(--gold);
+      border-radius: 20px;
+      display: inline-block;
+      transition: background 0.2s;
+      flex-shrink: 0;
+    }
+
+    nav a:hover, nav a:active {
+      background: var(--gold);
+      color: var(--deep);
+    }
+
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 1.5rem 1rem 4rem;
+    }
+
+    .bhajan {
+      margin-bottom: 3rem;
+      scroll-margin-top: 120px;
+    }
+
+    .bhajan-title {
+      background: linear-gradient(90deg, var(--saffron), var(--gold));
+      color: white;
+      padding: 0.6rem 1.2rem;
+      border-radius: 8px 8px 0 0;
+      font-size: 1rem;
+      font-weight: bold;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .bhajan-body {
+      background: white;
+      border: 1px solid #f0d5b0;
+      border-top: none;
+      border-radius: 0 0 8px 8px;
+      padding: 1.2rem 1.4rem;
+      line-height: 2;
+      font-size: 1.05rem;
+      box-shadow: 0 2px 6px rgba(200,120,0,0.08);
+    }
+
+    .bhajan-body p {
+      margin-bottom: 0.1rem;
+    }
+
+    .stanza {
+      margin-bottom: 1rem;
+    }
+
+    .stanza:last-child {
+      margin-bottom: 0;
+    }
+
+    .divider {
+      text-align: center;
+      color: var(--gold);
+      font-size: 1.2rem;
+      margin: 0.6rem 0;
+      letter-spacing: 0.3em;
+    }
+
+    .repeat-note {
+      color: var(--muted);
+      font-size: 0.88rem;
+      font-style: italic;
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem 1rem;
+      color: var(--muted);
+      font-size: 0.85rem;
+      border-top: 1px solid #f0d5b0;
+    }
+
+    footer .jai {
+      font-size: 1.1rem;
+      color: var(--saffron);
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="om">🕉</div>
+  <h1>Bhajan Baithak</h1>
+  <p>12th July &nbsp;·&nbsp; Sing along with joy</p>
+</header>
+
+<nav>
+  <a href="#s1">Om Gan Ganapati</a>
+  <a href="#s2">Ganesh Dheemahi</a>
+  <a href="#s3">Satyam Shivam</a>
+  <a href="#s4">O Paalanhare</a>
+  <a href="#s5">Mithe Ras Se</a>
+  <a href="#s6">Achyutam Keshavam</a>
+  <a href="#s7">Shri Krishna Govinda</a>
+  <a href="#s8">Yashomati Maiya</a>
+  <a href="#s9">Hey Ram</a>
+  <a href="#s10">Ram Aayenge</a>
+  <a href="#s11">Mere Ghar Ram</a>
+  <a href="#s12">Ram Medley</a>
+  <a href="#s13">Shree Ram Chandra</a>
+  <a href="#s14">Mera Aapki Kripa</a>
+  <a href="#s15">Tu Pyar Ka Sagar</a>
+  <a href="#s16">Shiv Kailash</a>
+  <a href="#s17">Om Namah Shivay</a>
+  <a href="#s18">Karpur Gauram</a>
+  <a href="#s19">Namo Namo Shankara</a>
+  <a href="#s20">Closing Medley</a>
+  <a href="#s21">Gayatri Mantra</a>
+</nav>
+
+<main>
+
+  <!-- 1 -->
+  <div class="bhajan" id="s1">
+    <div class="bhajan-title">1. Om Gan Ganapataye Namo Namah</div>
+    <div class="bhajan-body">
+      <div class="stanza">
+        <p>Om Gan Ganapataye Namo Namah</p>
+        <p>Shree Siddhi Vinayak Namo Namah</p>
+        <p>Ashtavinayak Namo Namah</p>
+        <p>Ganapati Bappa Moraya</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2 -->
+  <div class="bhajan" id="s2">
+    <div class="bhajan-title">2. Ganesh Dheemahi</div>
+    <div class="bhajan-body">
+      <div class="stanza">
+        <p>Gananayaka Ganadaivataya Ganadaksha Yadhimahi</p>
+        <p>Guna shariraya Guna Manditaya Guneshanay Dhimahi</p>
+        <p>Gunaditaya Gunadhishaya Guna pravishtaya Dhimahai</p>
+        <p>Ekadantaya Vakratundaya Gauri tanahaya yadhi mahi</p>
+        <p>Gajeshanaya Bhalchandraya Shree Ganeshaya Dhimahi</p>
+      </div>
+      <div class="divider">✦ ✦ ✦</div>
+      <div class="stanza">
+        <p>Gaanachaturaya Ganaapranaya Gaanantaratmane</p>
+        <p>Gaanot Sukhay Gaanamattaya Gannott Sukha Mana Se</p>
+        <p>Guru Pujitaya, Guru Daivataya, Guru Kulasthaine</p>
+        <p>Guru Vikramaya, Guiyya Pravaraya Gurave Guna Gura ve</p>
+        <p>Gurudaitya Kalakchetre, Guru Dharma Sada Rakdhyaya</p>
+        <p>Guru Putra Paritratre Guru Pakhand Khand Khaya</p>
+        <p>Geet Saraya, Geet Tatvaya Geet Kotraya Dhimahi</p>
+        <p>Gudha Gulfaya, Gandha Mattaya Gojaya Pradaya Dhimahi</p>
+        <p>Gunaditaya Gunadhishaya Guna Pravishtaya Dhimahai</p>
+      </div>
+      <div class="divider">✦ ✦ ✦</div>
+      <div class="stanza">
+        <p>Ekadantaya Vakratundaya Gauri Tanahaya Yadhi Mahi</p>
+        <p>Gajeshanaya Bhalchandraya Shree Ganeshaya Dhimahi</p>
+        <p class="repeat-note">(repeat)</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- 3 -->
+  <div class="bhajan" id="s3">
+    <div class="bhajan-title">3. Satyam Shivam Sundaram</div>
+    <div class="bhajan-body">
+      <div class="stanza">
+        <p>Ishwar satya hai, Satya hi Shiv hai</p>
+        <p>Shiv hi sundar hai</p>
+        <p>Jaago uth kar dekho</p>
+        <p>Jeet jyot ujaagar hai</p>
+        <p>Satyam Shivam sundaram, satyam Shivam sundaram</p>
+        <p>Satyam Shivam sundaram, satyam Shivam sundaram</p>
+      </div>
+      <div class="divider">✦</div>
+      <div class="stanza">
+        <p>Raam avadh mein, kaashi mein Shiv, kanhaa vrindaavan mein</p>
+        <p>Dayaa karo Prabhu, dekho inko <span class="repeat-note">(x2)</span></p>
+        <p>Har ghar ke aangan mein</p>
+        <p>Radha Mohan sharanam</p>
+        <p>Satyam Shivam sundaram</p>
+      </div>
+      <div class="divider">✦</div>
+      <div class="stanza">
+        <p>Ek soorya hai, ek gagan hai, ek hi dharti mata</p>
+        <p>Dayaa karo Prabhu, ek bane sab <span class="repeat-note">(x2)</span></p>
+        <p>Sab ka ek se naata</p>
+        <p>Radha Mohan sharanam</p>
+        <p>Satyam Shivam sundaram</p>
+      </div>
+      <div class="divider">✦</div>
+      <div class="stanza">
+        <p>Satya hi Shiv hai, Shiv hi sundar hai — aah aah</p>
+        <p>Satyam Shivam sundaram, aah satyam Shivam sundaram</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- 4 -->
+  <div class="bhajan" id="s4">
+    <div class="bhajan-title">4. O Paalanhare</div>
+    <div class="bhajan-body">
+      <div class="stanza">
+        <p>O paalanhaare nirgun aur nyaare</p>
+        <p>Tumre bin hamra kaunon naahin</p>
+      </div>
+      <div class="divider">✦</div>
+      <div class="stanza">
+        <p>Humri uljhan suljhaao bhagwan</p>
+        <p>Tumre bin hamra kaunon naahin</p>
+      </div>
+      <div class="divider">✦</div>
+      <div class="stanza">
+        <p>Tumhe humka ho sambhaale</p>
+        <p>Tumhe hamre rakhwaale</p>
+        <p>Tumre bin hamra kaunon naahin</p>
+      </div>
+      <div class="divider">✦</div>
+      <div class="stanza">
+        <p>Chanda mein tumhe, to bhare ho chaandni</p>
+        <p>Sooraj mein ujaala tumhe se</p>
+        <p>Yeh gagan hai magan tumhe, to diye ho isse taare</p>
+        <p>Bhagwan yeh jeevan, tumhe na sanwaaroge</p>
+        <p>To kya koi sanwaare</p>
+        <p>O paalanhaare nirgun aur nyaare</p>
+        <p>Tumre bin hamra kaunon naahin</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- 5 -->
+  <div class="bhajan" id="s5">
+    <div class="bhajan-title">5. Mithe Ras Se Bharori</div>
+    <div class="bhajan-body">
+      <div class="stanza">
+        <p>Meethe Ras Se Bharori, Raadha Raani Laage, Raadha Raani Laage</p>
+        <p>Mane Khaaro Khaaro, Yamunaji-no Paani Laage <span class="repeat-note">(x2)</span></p>
+      </div>
+      <div class="divider">✦</div>
+      <div class="stanza">
+        <p>Yamuna Maiya Kaadi Kaadi, Raadha Gori Gori</p>
+        <p>Vrindavan Mein Dhoom Machave, Barsane Ri Chori <span class="repeat-note">(x2)</span></p>
+        <p>Vraj Dhaam Raadhaju ki, Raj Dhaani Laage, Raj Dhaani Laage</p>
+        <p>Mane Pyaaro Pyaaro, Yamunaji-no Paani Laage <span class="repeat-note">(x2)</span></p>
+      </div>
+      <div class="divider">✦</div>
+      <div class="stanza">
+        <p>Na Bhaave Maney Maakhan Misri, Ab Na Koi Mithai</p>
+        <p>Maari Jeebhariya Ne Bhaave Ab To Raadha Naama Malai <span class="repeat-note">(x2)</span></p>
+        <p>Vrasha Bhanu Ki Lali To, Guna Dhaani Laage, Guna Dhaani Laage</p>
+        <p>Mane Pyaaro Pyaaro, Yamunaji-ro Paani Laage <span class="repeat-note">(x2)</span></p>
+      </div>
+      <div class="divider">✦</div>
+      <div class="stanza">
+        <p>Mithe Ras Se Bharori, Raadha Raani Laage, Raadha Raani Laage</p>
+        <p>Mane Kaaro Kaaro, Yamunaji-no Paani Laage <span class="repeat-note">(x2)</span></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- 6 -->
+  <div class="bhajan" id="s6">
+    <div class="bhajan-title">6. Achyutam Keshavam</div>
+    <div class="bhajan-body">
+      <div class="stanza">
+        <p>Achyutam Keshavam Krishna Damodaram <span class="repeat-note">(x2)</span></p>
+        <p>Rama Naraynam Janaki Vallabham <span class="repeat-note">(x2)</span></p>
+      </div>
+      <div class="divider">✦</div>
+      <div class="stanza">
+        <p>Kaun Kehte Hai Bhagvan Aate Nahi <span class="repeat-note">(x2)</span></p>
+        <p>Tum Hum Meera Ke Jaise Bulate Nahi <span class="repeat-note">(x2)</span></p>
+        <p>Achyutam Keshavam Krishna Damodaram <span class="repeat-note">(x2)</span></p>
+        <p>Rama Naraynam Janaki Vallabham <span class="repeat-note">(x2)</span></p>
+      </div>
+      <div class="divider">✦</div>
+      <div class="stanza">
+        <p>Kaun Kehte Hai Bhagvan Khaate Nahi <span class="repeat-note">(x2)</span></p>
+        <p>Ber Shabri ke jaise khilate Nahi <span class="repeat-note">(x2)</span></p>
+        <p>Achyutam Keshavam Krishna Damodaram <span class="repeat-note">(x2)</span></p>
+        <p>Rama Naraynam Janakivallabham <span class="repeat-note">(x2)</span></p>
+      </div>
+      <div class="divider">✦</div>
+      <div class="stanza">
+        <p>Kaun Kehte Hai Bhagvan Sote Nahi <span class="repeat-note">(x2)</span></p>
+        <p>Maa Yashoda Ke Jaise Sulate Nahin <span class="repeat-note">(x2)</span></p>
+        <p>Achyutam Keshavam Krishna Damodaram <span class="repeat-note">(x2)</span></p>
+        <p>Rama Naraynam Janakivallabham <span class="repeat-note">(x2)</span></p>
+      </div>
+      <div class="divider">✦</div>
+      <div class="stanza">
+        <p>Kaun Kehte Hai Bhagvan Nachthe Nahi</p>
+        <p>Gopiyo Ki Tarah Hum Nachathae Nahi</p>
+        <p>Achyutam Keshavam Krishna Damodaram</p>
+        <p>Rama Naraynam Janakivallabham</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- 7 -->
+  <div class="bhajan" id="s7">
+    <div class="bhajan-title">7. Shri Krishna Govinda Hare Murari</div>
+    <div class="bhajan-body">
+      <div class="stanza">
+        <p>Shri Krishna Govinda Hare Murari</p>
+        <p>He Nath Narayan Vasudeva <span class="repeat-note">(x2)</span></p>
+      </div>
+      <div class="divider">✦</div>
+      <div class="stanza">
+        <p>Pitu Maat Swami Sakha Humare</p>
+        <p>He Nath Narayan Vasudeva <span class="repeat-note">(x2)</span></p>
+        <p>Shree Krishna Govind Hare Murari</p>
+        <p>He Nath Narayan Vasudeva <span class="repeat-note">(x2)</span></p>
+      </div>
+      <div class="divider">✦</div>
+      <div class="stanza">
+        <p>Thakur Humare Prano Se Pyaare</p>
+        <p>Tum Ho Humare Hum Hain Tumhare <span class="repeat-note">(x2)</span></p>
+        <p>He Nath Narayan Vasudeva <span class="repeat-note">(x2)</span></p>
+        <p>Shree Krishna Govind Hare Murari</p>
+        <p>He Nath Narayan Vasudeva <span class="repeat-note">(x2)</span></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- 8 -->
+  <div class="bhajan" id="s8">
+    <div class="bhajan-title">8. Yashomati Maiya Se</div>
+    <div class="bhajan-body">
+      <div class="stanza">
+        <p>Yashomati Maiyaa Se, Bole Nandalaala</p>
+        <p>Raadha Kyon Gori, Main Kyon Kaala <span class="repeat-note">(x2)</span></p>
+      </div>
+      <div class="divider">✦</div>
+      <div class="stanza">
+        <p>Boli Muskaati Maiya, Lalan Ko Bataaya <span class="repeat-note">(x2)</span></p>
+        <p>Kaali Andhiyari Aadhi, Raat Men Tu Aaya</p>
+        <p>Laadala Kanhaiya Meraa, Kaali Kamali Vaala</p>
+        <p>Isi Lie Kaala</p>
+        <p>Yashomati Maiya Se Bole Nandalaala</p>
+        <p>Raadha Kyon Gori Main Kyon Kaala <span class="repeat-note">(x2)</span></p>
+      </div>
+      <div class="divider">✦</div>
+      <div class="stanza">
+        <p>Boli Muskaati Maiya, Sun Mere Pyaare <span class="repeat-note">(x2)</span></p>
+        <p>Gori Gori Raadhika Ke, Nain Kajaraare</p>
+        <p>Kaale Nainon Vaali Ne, Aisa Jaadu Daala</p>
+        <p>Isi Lie Kaala</p>
+        <p>Yashomati Maiya Se Bole Nandalaala</p>
+        <p>Raadha Kyon Gori Main Kyon Kaala <span class="repeat-note">(x2)</span></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- 9 -->
+  <div class="bhajan" id="s9">
+    <div class="bhajan-title">9. Hey Ram Hey Ram</div>
+    <div class="bhajan-body">
+      <div class="stanza">
+        <p>Hey Ram, Hey Ram <span class="repeat-note">(x2)</span></p>
+        <p>Jag Mein Sacho Tero Naam</p>
+        <p>Hey Ram, Hey Ram <span class="repeat-note">(x2)</span></p>
+      </div>
+      <div class="divider">✦</div>
+      <div class="stanza">
+        <p>Tu Hi Mata, Tu Hi Pita Hai <span class="repeat-note">(x4)</span></p>
+        <p>Tu Hi To Hai Radha Ka Shyam</p>
+        <p>Hey Ram, Hey Ram <span class="repeat-note">(x2)</span></p>
+      </div>
+      <div class="divider">✦</div>
+      <div class="stanza">
+        <p>Tu Antaryami, Sabka Swami <span class="repeat-note">(x4)</span></p>
+        <p>Tere Charno Men Charo Dhaam</p>
+        <p>Hey Ram, Hey Ram <span class="repeat-note">(x2)</span></p>
+      </div>
+      <div class="divider">✦</div>
+      <div class="stanza">
+        <p>Tu Hi Bigade, Tu Hi Sawaren <span class="repeat-note">(x4)</span></p>
+        <p>Iss Jag Ke Sare Kaam</p>
+        <p>Hey Ram, Hey Ram <span class="repeat-note">(x2)</span></p>
+      </div>
+      <div class="divider">✦</div>
+      <div class="stanza">
+        <p>Tu Hi Jagdata, Vishwavidhata <span class="repeat-note">(x4)</span></p>
+        <p>Tu Hi Subah Tuhi Shaam</p>
+        <p>Hey Ram, Hey Ram <span class="repeat-note">(x2)</span></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- 10 -->
+  <div class="bhajan" id="s10">
+    <div class="bhajan-title">10. Ram Aayenge</div>
+    <div class="bhajan-body">
+      <div class="stanza">
+        <p>Meri Jhopdi Ke Bhaag, Aaj Khul Jayenge Ram Aayenge</p>
+        <p>Ram Aayenge Aayenge, Ram Aayenge</p>
+      </div>
+      <div class="divider">✦</div>
+      <div class="stanza">
+        <p>Ram Aayenge Toh Angana Sajaungi</p>
+        <p>Deep Jala Ke Diwali Main Manaungi <span class="repeat-note">(x2)</span></p>
+        <p>Mere Janmon Ke Saare Paap, Mitt Jayenge Ram Aayenge</p>
+        <p>Meri Jhopdi Ke Bhaag, Aaj Khul Jayenge Ram Aayenge</p>
+      </div>
+      <div class="divider">✦</div>
+      <div class="stanza">
+        <p>Ram Jhulenge Toh Paalna Jhulaungi</p>
+        <p>Meethe Meethe Main Bhajan Sunaungi <span class="repeat-note">(x2)</span></p>
+        <p>Meri Zindagi Ke Saare Dukh, Mitt Jayenge Ram Aayenge</p>
+        <p>Meri Jhopdi Ke Bhaag, Aaj Khul Jayenge Ram Aayenge</p>
+      </div>
+      <div class="divider">✦</div>
+      <div class="stanza">
+        <p>Main Toh Ruchi Ruchi Bhog Lagaungi</p>
+        <p>Maakhan Mishri Main Ram Ko Khilaungi <span class="repeat-note">(x2)</span></p>
+        <p>Pyari Pyari Radhe, Pyare Shyam Sang Aayenge</p>
+        <p>Ram Aayenge Aayenge, Ram Aayenge</p>
+        <p>Meri Jhopdi Ke Bhaag, Aaj Khul Jayenge Ram Aayenge</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- 11 -->
+  <div class="bhajan" id="s11">
+    <div class="bhajan-title">11. Mere Ghar Ram Aaye Hai + Ram Ratan Dhan Payo</div>
+    <div class="bhajan-body">
+      <div class="stanza">
+        <p>Meri Chaukhat Pe Chal Ke Aaj Charo Dham Aaye Hain</p>
+        <p>Bajao Dhol Swagat Mein Mere Ghar Ram Aaye Hain</p>
+        <p>Katha Shabri Ki Jaise Judd Gayi Meri Kahaani Se</p>
+        <p>Na Roko Aaj Dhone Do Charan Aankhon Ke Paani Se</p>
+        <p>Bahut Khush Hain Mere Aansu Ke Prabhu Ke Kaam Aaye Hain</p>
+        <p>Bajao Dhol Swagat Mein Mere Ghar Ram Aaye Hai</p>
+      </div>
+      <div class="divider">✦</div>
+      <div class="stanza">
+        <p>Vastu Amolik Di Mere Satguru <span class="repeat-note">(x2)</span></p>
+        <p>Kirpa Kar Apnaayo</p>
+        <p>Paayo Ji Maine, Kirpa Kar Apnaayo</p>
+        <p>Paayo ji maine ram ratan dhan paayo <span class="repeat-note">(x2)</span></p>
+      </div>
+      <div class="divider">✦</div>
+      <div class="stanza">
+        <p>Janam Janam Ki Punji Payi <span class="repeat-note">(x2)</span></p>
+        <p>Jag Me Sabhi Khuvaayo</p>
+        <p>Paayo Ji Maine, Jag me sabhi khuvaayo</p>
+        <p>Paayo ji maine ram ratan dhan paayo <span class="repeat-note">(x2)</span></p>
+      </div>
+      <div class="divider">✦</div>
+      <div class="stanza">
+        <p>Darshan Paa Ke Hey Avtaari</p>
+        <p>Dhanya Hue Hain Nain Pujaari</p>
+        <p>Jeewan Naiyan Tumne Taari</p>
+        <p>Mangal Bhawan Amangal Haari <span class="repeat-note">(x3)</span></p>
+        <p>Nirdhan Ka Tum Dhan Ho Raghav</p>
+        <p>Tum Hi Ramayan Ho Raghav</p>
+        <p>Sab Dukh Harna Avadh Bihari</p>
+        <p>Mangal Bhawan Amangal Haari <span class="repeat-note">(x3)</span></p>
+        <p>Charan Ki Dhool Le Loon Main</p>
+        <p>Mere Bhagwan Aaye Hai</p>
+        <p>Bajao Dhol Swagat Mein</p>
+        <p>Mere Ghar Ram Aaye Hai</p>
+        <p>Meri Chaukhat Pe Chal Ke Aaj, Charo Dham Aaye Hain</p>
+        <p>Bajao Dhol Swagat Mein, Mere Ghar Ram Aaye Hain</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- 12 -->
+  <div class="bhajan" id="s12">
+    <div class="bhajan-title">12. Ram Medley</div>
+    <div class="bhajan-body">
+      <div class="stanza">
+        <p>Hey Ram, Hey Ram <span class="repeat-note">(x2)</span></p>
+        <p>Jag Mein Sacho Tero Naam</p>
+        <p>Tu Antaryami, Sabka Swami <span class="repeat-note">(x4)</span></p>
+        <p>Tere Charno Men Charo Dhaam</p>
+        <p>Hey Ram, Hey Ram <span class="repeat-note">(x2)</span></p>
+      </div>
+      <div class="divider">· · ·</div>
+      <div class="stanza">
+        <p>Raghupati Raghav Raja Ram</p>
+        <p>Patita Pavan Sitaram <span class="repeat-note">(x2)</span></p>
+        <p>Ishwar Allah Tero Nam,</p>
+        <p>Sabako Sanmati De Bhagawan <span class="repeat-note">(x2)</span></p>
+        <p>Raghupati Raghav Raja Ram</p>
+        <p>Patita Pavan Sitaram</p>
+      </div>
+      <div class="divider">· · ·</div>
+      <div class="stanza">
+        <p>Mangal Bhavan Amangal Haari</p>
+        <p>Dravahu Sudasarath Ajar Bihari</p>
+        <p>Ram Siya Ram, Siya Ram Jai Jai Ram <span class="repeat-note">(x2)</span></p>
+      </div>
+      <div class="divider">· · ·</div>
+      <div class="stanza">
+        <p>Jai Raghunandan, Jai Siyaram</p>
+        <p>Man Se Japale Sitaram <span class="repeat-note">(x20)</span></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- 13 -->
+  <div class="bhajan" id="s13">
+    <div class="bhajan-title">13. Shree Ram Chandra Kripalu</div>
+    <div class="bhajan-body">
+      <div class="stanza">
+        <p>Shree Ram Chandra Kripalu Bhaja Mana</p>
+        <p>Harana Bhavabhaya Daarunam</p>
+        <p>Navakanj Lochana Kanjamukh Kara Kanjapada Kanjaarunam</p>
+      </div>
+      <div class="divider">✦</div>
+      <div class="stanza">
+        <p>Kandarapa Aganeeta Ameeta Chabi Nava Neela Neeraj Sundaram</p>
+        <p>Patapeeta Maanahu Tarita Ruchi-Suchi Naumi Janaka Sutaavaram</p>
+      </div>
+      <div class="divider">✦</div>
+      <div class="stanza">
+        <p>Bhaju Deena Bandhu Dinesha Daanava Daitya Vansha Nikandanam</p>
+        <p>Raghunanda Aananda Kanda Kaushala Chanda Dasharatha Nandanam</p>
+      </div>
+      <div class="divider">✦</div>
+      <div class="stanza">
+        <p>Shira Mukuta Kundala Tilaka Charu Udaaru Anga Vibushanam</p>
+        <p>Aajaanu Bhuj Shar Chapa Dhara Sangraama Jita Khara Dushanam</p>
+      </div>
+      <div class="divider">✦</div>
+      <div class="stanza">
+        <p>Iti Vadati Tulsi Daasa Shankara Sheesha Muni Mana Ranjanam</p>
+        <p>Mama Hridaya Kanja Nivaasa Karu Kaamaadi Khaladala Ganjanam</p>
+        <p>Shree Ram Chandra Kripalu Bhaja Mana</p>
+        <p>Harana Bhavabhaya Daarunam</p>
+        <p>Navakanj Lochana Kanjamukh Kara Kanjapada Kanjaarunam</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- 14 -->
+  <div class="bhajan" id="s14">
+    <div class="bhajan-title">14. Mera Aapki Kripa Se</div>
+    <div class="bhajan-body">
+      <div class="stanza">
+        <p>Mera Aapki Krupa Se, Sab Kaam Ho Raha Hai <span class="repeat-note">(x2)</span></p>
+        <p>Karte Ho Tum Kanhaiya, Mera Naam Ho Raha Hai <span class="repeat-note">(x2)</span></p>
+      </div>
+      <div class="divider">✦</div>
+      <div class="stanza">
+        <p>Patvaar Ke Bina Hi, Meri Naav Chal Rahi Hai <span class="repeat-note">(x2)</span></p>
+        <p>Bhakto Ke Mange Bin Hi, Har Cheez Mil Nahi Hai <span class="repeat-note">(x2)</span></p>
+        <p>Karta Nahi Mein Kuch Bhi, Sab Kam Ho Raha Hai <span class="repeat-note">(x2)</span></p>
+        <p>Karte Ho Tum Kanhaiya, Mera Naam Ho Raha Hai <span class="repeat-note">(x2)</span></p>
+        <p>Mera Aapki Krupa Se, Sab Kaam Ho Raha Hai <span class="repeat-note">(x2)</span></p>
+      </div>
+      <div class="divider">✦</div>
+      <div class="stanza">
+        <p>Meri Zindagi Mein Tum Ho, Mere Pass Kya Kami Hai <span class="repeat-note">(x2)</span></p>
+        <p>Mujhe Aur Abh Kisi ki, Darkaar Hi Nahi Hai <span class="repeat-note">(x2)</span></p>
+        <p>Marzi Hai Teri Datta, Acha Hi Ho Raha Hai <span class="repeat-note">(x2)</span></p>
+        <p>Karte Ho Tum Kanhaiya, Mera Naam Ho Raha Hai <span class="repeat-note">(x2)</span></p>
+        <p>Mera Aapki Krupa Se, Sab Kaam Ho Raha Hai <span class="repeat-note">(x2)</span></p>
+        <p>Sab Naam ho raha hai <span class="repeat-note">(x3)</span></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- 15 -->
+  <div class="bhajan" id="s15">
+    <div class="bhajan-title">15. Tu Pyar Ka Sagar Hai</div>
+    <div class="bhajan-body">
+      <div class="stanza">
+        <p>Tu pyaar ka saagar hai <span class="repeat-note">(x2)</span></p>
+        <p>Teri ek boond ke pyaase hum <span class="repeat-note">(x2)</span></p>
+        <p>Lauta jo diya tune <span class="repeat-note">(x2)</span></p>
+        <p>Chale jaayenge jahaan se hum <span class="repeat-note">(x2)</span></p>
+      </div>
+      <div class="divider">✦</div>
+      <div class="stanza">
+        <p>Ghaayal mann ka paagal panchhi, Udne ko beqaraar <span class="repeat-note">(x2)</span></p>
+        <p>Pankh hai komal, aankh hai dhundali</p>
+        <p>Jaana hai saagar paar <span class="repeat-note">(x2)</span></p>
+        <p>Ab tu hi isse samjha <span class="repeat-note">(x2)</span></p>
+        <p>Raah bhoole the kahan se hum <span class="repeat-note">(x2)</span></p>
+        <p>Tu pyaar ka saagar hai</p>
+        <p>Teri ek boond ke pyaase hum <span class="repeat-note">(x2)</span></p>
+      </div>
+      <div class="divider">✦</div>
+      <div class="stanza">
+        <p>Idhar jhoomke gaaye zindagi</p>
+        <p>Udhar hai maut khadi <span class="repeat-note">(x2)</span></p>
+        <p>Koi kya jaane kahan hai seema</p>
+        <p>Uljhan aan padi <span class="repeat-note">(x2)</span></p>
+        <p>Kaanon mein zara keh de <span class="repeat-note">(x2)</span></p>
+        <p>Ke aaye kaun disha se hum <span class="repeat-note">(x2)</span></p>
+        <p>Tu pyaar ka saagar hai</p>
+        <p>Teri ek boond ke pyaase hum <span class="repeat-note">(x2)</span></p>
+        <p>Tu pyaar ka saagar hai <span class="repeat-note">(x2)</span></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- 16 -->
+  <div class="bhajan" id="s16">
+    <div class="bhajan-title">16. Shiv Kailash Ke Waasi</div>
+    <div class="bhajan-body">
+      <div class="stanza">
+        <p>Shiv Kailashon ke waasi, Dhauli dhaaron ke raja</p>
+        <p>Shankar, sankat harna <span class="repeat-note">(x2)</span></p>
+      </div>
+      <div class="divider">✦</div>
+      <div class="stanza">
+        <p>Tere Kailashon ka ant na paaya <span class="repeat-note">(x2)</span></p>
+        <p>Ant be-ant teri maya</p>
+        <p>O, Bhole Baba, ant be-ant teri maya</p>
+        <p>Shankar, sankat harna <span class="repeat-note">(x2)</span></p>
+      </div>
+      <div class="divider">✦</div>
+      <div class="stanza">
+        <p>Bel ki pattiyan, bhaang, dhatura <span class="repeat-note">(x2)</span></p>
+        <p>Shiv ji ke mann ko lubhaaye</p>
+        <p>O, Bhole Baba, Shiv ji ke mann ko lubhaye</p>
+        <p>Shankar, sankat harna <span class="repeat-note">(x2)</span></p>
+      </div>
+      <div class="divider">✦</div>
+      <div class="stanza">
+        <p>Ek tha dera tera Chambe de chagana <span class="repeat-note">(x2)</span></p>
+        <p>Dooja laayi baitha bhar mora</p>
+        <p>O, Bhole Baba, dooja laayi baitha bhar mora</p>
+        <p>Shankar, sankat harna <span class="repeat-note">(x2)</span></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- 17 -->
+  <div class="bhajan" id="s17">
+    <div class="bhajan-title">17. Om Namah Shivay</div>
+    <div class="bhajan-body">
+      <div class="stanza">
+        <p>Om Namah Shivaya Om Namah Shivaya Hara Hara Bole Namah Shivaya</p>
+      </div>
+      <div class="divider">✦</div>
+      <div class="stanza">
+        <p>Rameshwara Shiva Rameshwara Hara Hara Bole Namah Shivaya</p>
+        <p>Someshwara Shiva Someshwara Hara Hara Bole Namah Shivaya</p>
+        <p>Ganga Dhara Shiva Ganga Dhara Hara Hara Bole Namah Shivaya</p>
+        <p>Koteshwara Shiva Koteshwara Hara Hara Bole Namah Shivaya</p>
+        <p>Vishweshvara Shiva Vishweshvara Hara Hara Bole Namah Shivaya</p>
+        <p>Jatadhara Shiva Jatadhara Hara Hara Bole Namah Shivaya</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- 18 -->
+  <div class="bhajan" id="s18">
+    <div class="bhajan-title">18. Karpur Gauram</div>
+    <div class="bhajan-body">
+      <div class="stanza">
+        <p>Karpūragauraṃ Karuṇāvatāraṃ</p>
+        <p>Saṃsārasāram Bhujagendrahāram</p>
+        <p>Sadāvasantaṃ Hṛdayāravinde</p>
+        <p>Bhavaṃ Bhavānīsahitaṃ Namāmi</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- 19 -->
+  <div class="bhajan" id="s19">
+    <div class="bhajan-title">19. Namo Namo Shankara</div>
+    <div class="bhajan-body">
+      <div class="stanza">
+        <p>Jai ho, Jai ho Shankara <em>(Bholenath Shankara)</em></p>
+        <p>Aadi Dev Shankara <em>(Hey Shivay Shankara)</em></p>
+        <p>Tere Jaap ke bina <em>(Bholenath Shankara)</em></p>
+        <p>Chale Ye Saans Kis Tarah? <em>(Hey Shivay Shankara)</em></p>
+        <p>Mera Karm tu hi jaane, Kya Bura hai kya bhalaa</p>
+        <p>Tere Raaste pe main to Aankh Moond ke Chalaa</p>
+        <p>Tere Naam Ki Jot Ne, Saara Har Liya Tamas Mera</p>
+        <p>Namo-Namo ji Shankara, Bholenath Shankara</p>
+        <p>Jai Triloknath Shambhu, Hey Shivay Shankara</p>
+        <p>Rudradev Hey Maheshvara</p>
+      </div>
+      <div class="divider">✦</div>
+      <div class="stanza">
+        <p>Srishti ke Janam se Bhi, Pehle Tera Vaas tha</p>
+        <p>Ye Jag Rahe Ya Naa Rahe, Rahegi Teri Aastha</p>
+        <p>Kya Samay? Kya Pralay? Dono Mein Teri Mahaanta</p>
+        <p>Seepiyon ki Ontt Main <em>(Bholenath Shankara)</em></p>
+        <p>Motiyan Ho Jis tarah <em>(Hey Shivay Shankara)</em></p>
+        <p>Mere Mann Mein Shankara <em>(Bholenath Shankara)</em></p>
+        <p>Tu Basa Hai Uss Tarah <em>(Hey Shivay Shankara)</em></p>
+        <p>Mujhe Bharam Tha Jo Hai Mera, Tha Kabhi Nahin Mera</p>
+        <p>Arth Kya Nirarth Kya, Jo Bhi Hai Sabhi Tera</p>
+        <p>Tere Saamne Hai Jhuka, Mere Sar Pe Haath Rakh Tera</p>
+        <p>Namo-Namo ji Shankara, Bholenath Shankara</p>
+        <p>Hey Triloknath Shambhu, Hey Shivay Shankara</p>
+        <p>Rudradev hey Maheshvara</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- 20 -->
+  <div class="bhajan" id="s20">
+    <div class="bhajan-title">20. Mashup – Closing Medley</div>
+    <div class="bhajan-body">
+
+      <div class="stanza">
+        <p style="font-weight:700; color:#7a3800;">Section 1 — Hare Rama / Shree Ram Jai Ram</p>
+      </div>
+      <div class="stanza">
+        <p>Hare Raama, Hare Rama, Rama Rama Hare Hare</p>
+        <p>Hare Krishna, Hare Krishna, Krishna Krishna Hare Hare <span class="repeat-note">(x2)</span></p>
+        <p>Shree Raam Jai Raam Jai Jai Ram <span class="repeat-note">(x2)</span></p>
+      </div>
+
+      <div class="divider">· · ·</div>
+
+      <div class="stanza">
+        <p style="font-weight:700; color:#7a3800;">Section 2 — Tum Utho Siya Shringaar Karo</p>
+      </div>
+      <div class="stanza">
+        <p>Tum Utho Siya Shringaar Karo</p>
+        <p>Shiv Dhanush Ram Ne Toda Hai <span class="repeat-note">(x2)</span></p>
+        <p>Toda Hai Bhai Toda Hai, Sita Se Naata Joda Hai <span class="repeat-note">(x2)</span></p>
+        <p>Tum Utho Siya Shringaar Karo, Shiv Dhanush Ram Ne Toda Hai</p>
+      </div>
+      <div class="stanza">
+        <p>Sheesh Siya K Chunar Sohe, Teeke Ki Chhavi Nyari Hai <span class="repeat-note">(x2)</span></p>
+        <p>Nyari Nyari Bhai Nyari Hai, Raghuvar Ko Janki Pyaari Hai <span class="repeat-note">(x2)</span></p>
+        <p>Tum Utho Siya Shringaar Karo, Shiv Dhanush Ram Ne Toda Hai <span class="repeat-note">(x2)</span></p>
+      </div>
+
+      <div class="divider">· · ·</div>
+
+      <div class="stanza">
+        <p style="font-weight:700; color:#7a3800;">Section 3 — Kabhi Ram Banke Kabhi Shyam Banke</p>
+      </div>
+      <div class="stanza">
+        <p>Tum Ram Roop Mein Aana <span class="repeat-note">(x2)</span></p>
+        <p>Sita Saath Leke, Dhanush Haat Leke</p>
+        <p>Chale Aana Prabhu Ji Chale Aana…</p>
+        <p>Kabhi Ram Banke Kabhi Shyam Banke Chale Aana Prabhu Ji Chale Aana <span class="repeat-note">(x2)</span></p>
+      </div>
+      <div class="stanza">
+        <p>Tum Shyam Roop Mein Aana <span class="repeat-note">(x2)</span></p>
+        <p>Radha Saath Leke, Murli Haat Leke</p>
+        <p>Chale Aana Prabhu Ji Chale Aana…</p>
+        <p>Kabhi Ram Banke Kabhi Shyam Banke…</p>
+      </div>
+
+      <div class="divider">· · ·</div>
+
+      <div class="stanza">
+        <p style="font-weight:700; color:#7a3800;">Section 4 — Shree Krishna Govind Hare Murari</p>
+      </div>
+      <div class="stanza">
+        <p>Thakur Humare Prano Se Pyaare</p>
+        <p>Tum Ho Humare Hum Hain Tumhare</p>
+        <p>He Nath Narayan Vasudeva</p>
+        <p>Gaiyan Charaiya Maakhan Churaiya</p>
+        <p>Deeno Ki Naiya Ke Tum Hi Khivaiya</p>
+        <p>He Nath Narayan Vasudeva</p>
+        <p>Shree Krishna Govind Hare Murari</p>
+      </div>
+
+      <div class="divider">· · ·</div>
+
+      <div class="stanza">
+        <p style="font-weight:700; color:#7a3800;">Section 5 — Dama Dam Mast Kalandar / Lala Jhulelal</p>
+      </div>
+      <div class="stanza">
+        <p>Lala Jhulelal</p>
+        <p>O Laal Meri Pat Rakhio Bala Jhoole Laalan <span class="repeat-note">(x2)</span></p>
+        <p>Sindri Da Sehvan Da Sakhi Shabaaz Kalandar</p>
+        <p>Dama Dam Mast Kalandar, Ali Dam Dam De Andar</p>
+        <p>Dama Dam Mast Kalandar, Ali Da Pehla Number</p>
+        <p>O Laal Meri, O Laal Meri</p>
+        <p>Lala Jhulelal</p>
+      </div>
+      <div class="stanza">
+        <p>Chaar Charaag Tere Baran Hamesha <span class="repeat-note">(x3)</span></p>
+        <p>Panjwa Mein Baaran Aayi Bala Jhoole Laalan</p>
+        <p>O Panjwa Mein Baaran Aayi Bala Jhoole Laalan</p>
+        <p>Sindri Da Sehvan Da Sakhi Shabaaz Kalandar</p>
+        <p>Dama Dam Mast Kalandar, Ali Dam Dam De Andar</p>
+        <p>Dama Dam Mast Kalandar, Ali Da Pehla Number</p>
+      </div>
+
+      <div class="divider">· · ·</div>
+
+      <div class="stanza">
+        <p style="font-weight:700; color:#7a3800;">Section 6 — Mithe Ras Se Bharori</p>
+      </div>
+      <div class="stanza">
+        <p>Na Bhaave Maney Maakhan Misri, Ab Na Koi Mithai</p>
+        <p>Maari Jeebhariya Ne Bhaave Ab To Raadha Naama Malai</p>
+        <p>Vrasha Bhanu Ki Lali To, Guna Dhaani Laage, Guna Dhaani Laage</p>
+        <p>Mane Pyaaro Pyaaro, Yamunaji-No Paani Laage</p>
+        <p>Mithe Ras Se Bharori, Raadha Raani Laage, Raadha Raani Laage</p>
+        <p>Mane Kaaro Kaaro, Yamunaji-No Paani Laage</p>
+      </div>
+
+      <div class="divider">· · ·</div>
+
+      <div class="stanza">
+        <p style="font-weight:700; color:#7a3800;">End — Lala Jhulelal</p>
+      </div>
+      <div class="stanza">
+        <p>Lala Jhulelal <span class="repeat-note">(x4)</span></p>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- 21 -->
+  <div class="bhajan" id="s21" style="scroll-margin-top:120px">
+    <div class="bhajan-title">21. Gayatri Mantra</div>
+    <div class="bhajan-body">
+      <div class="stanza">
+        <p>Om bhur bhuvaha svaha</p>
+        <p>Tat savitur varenyam</p>
+        <p>Bhargo devasya dhimahi</p>
+        <p>Dhiyo yo nah prachodayat</p>
+      </div>
+    </div>
+  </div>
+
+</main>
+
+<footer>
+  <p class="jai">🙏 Jai Shri Ram · Jai Shiv Shankar · Jai Shri Krishna 🙏</p>
+  <p style="margin-top:0.5rem;">Bhajan Baithak · 12th July</p>
+</footer>
+
+</body>
+</html>
